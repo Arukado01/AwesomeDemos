@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Bounce",
+  "profile": "minimal@1",
+  "enable": ["resources", "save-json"],
+  "disable": [],
+  "menu": {
+    "visible": false,
+    "title": "Bounce",
+    "controls": "Move: A / D / Stick X"
+  }
+}

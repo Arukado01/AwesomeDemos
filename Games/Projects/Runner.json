@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Runner",
+  "profile": "minimal@1",
+  "enable": ["animation", "resources", "save-json"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 5,
+    "title": "Runner",
+    "controls": "Jump: W / South\nCrouch: S / West\nFast Fall: S / Stick Y"
+  }
+}

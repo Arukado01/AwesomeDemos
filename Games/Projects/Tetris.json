@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Tetris",
+  "profile": "minimal@1",
+  "enable": ["resources", "save-json"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 6,
+    "title": "Tetris",
+    "controls": "Move: Arrows / A / D / Stick X\nRotate: Up / W / North\nSoft Drop: Down / S / Stick Y\nHard Drop: Space / South"
+  }
+}

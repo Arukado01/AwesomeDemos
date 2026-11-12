@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Breakout",
+  "profile": "minimal@1",
+  "enable": ["resources", "save-json"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 8,
+    "title": "Breakout",
+    "controls": "Move: A / D / Stick X\nRestart: Enter"
+  }
+}

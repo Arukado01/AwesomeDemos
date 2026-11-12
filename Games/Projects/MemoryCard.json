@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "MemoryCard",
+  "profile": "minimal@1",
+  "enable": ["resources"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 2,
+    "title": "Memory Card",
+    "controls": "Flip: Any Click / Any Button"
+  }
+}

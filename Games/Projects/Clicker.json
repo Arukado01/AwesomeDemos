@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Clicker",
+  "profile": "minimal@1",
+  "enable": ["resources", "save-json"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 1,
+    "title": "Clicker",
+    "controls": "Hit: Left Click / South"
+  }
+}

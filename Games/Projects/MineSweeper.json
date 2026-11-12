@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "MineSweeper",
+  "profile": "minimal@1",
+  "enable": ["resources"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 4,
+    "title": "Minesweeper",
+    "controls": "Reveal: Left Click / South\nFlag: Right Click / West"
+  }
+}

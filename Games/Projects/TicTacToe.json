@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "TicTacToe",
+  "profile": "minimal@1",
+  "enable": ["resources"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 3,
+    "title": "Tic-Tac-Toe",
+    "controls": "Mode: 1 = vs AI / 2 = PvP\nPlay: Any Click / Any Button"
+  }
+}
