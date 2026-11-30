@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Pong",
+  "profile": "minimal@1",
+  "enable": ["resources"],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "order": 7,
+    "title": "Pong",
+    "controls": "Player 1: W / S / Left Stick Y\nPlayer 2: Arrows / Right Stick Y\nMenu: Up / Down + Enter"
+  }
+}
