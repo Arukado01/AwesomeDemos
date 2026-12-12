@@ -6,7 +6,7 @@
 #include <string>
 #include <vector>
 
-// El registro de demos reproduce el menú de la línea base F2B: ocho botones en su orden y Bounce interno.
+// El registro de demos reproduce el menú de la línea base: ocho botones en su orden y Bounce interno.
 int main() {
   const std::vector<std::string> menu = {"Clicker", "MemoryCard", "TicTacToe", "MineSweeper",
                                          "Runner",  "Tetris",     "Pong",      "Breakout"};
