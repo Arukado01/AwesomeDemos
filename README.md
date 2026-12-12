@@ -18,7 +18,7 @@ Con un commit fijo del motor, sin tenerlo en disco, en lugar de `AE_ENGINE_DIR`:
 cmake -S . -B Build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DAE_ENGINE_GIT_REPOSITORY=https://github.com/Arukado01/AwesomeEngine.git -DAE_ENGINE_GIT_TAG=<tag o commit>
 ```
 
-Esta versión de las demos se verificó con el motor en el commit `7c6b2177a5336e3398646375f8f506ccb11f325b`. Nunca se usa una rama que se mueve, como `main`: el build lo rechaza.
+Esta versión de las demos se verificó con el motor en el commit `522cb1aa9f99e265cb76919bfedcedce8017e5ac`. Nunca se usa una rama que se mueve, como `main`: el build lo rechaza.
 
 El ejecutable corre desde `Build/`: allí el build copia la base de `Content/` del motor y encima el `Content/` de este proyecto. `Save.json` (récords) y las capturas también viven en `Build/Content/`.
 
