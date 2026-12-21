@@ -3,11 +3,15 @@
 #include "TestSupport.h"
 
 #include <algorithm>
+#include <cstdlib>
 #include <string>
 #include <vector>
 
 // El registro repite el menú base, ocho botones y Bounce interno.
 int main() {
+  if (std::getenv("AE_TEST_FORCE_FAIL")) {
+    EXPECT_TRUE(false); // la prueba negativa comprueba que un fallo se ve
+  }
   const std::vector<std::string> menu = {"Clicker", "MemoryCard", "TicTacToe", "MineSweeper",
                                          "Runner",  "Tetris",     "Pong",      "Breakout"};
   const std::vector<std::string> titles = {"Clicker", "Memory Card", "Tic-Tac-Toe", "Minesweeper",

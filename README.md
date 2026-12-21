@@ -18,7 +18,7 @@ Con un commit fijo del motor, sin tenerlo en disco, en lugar de `AE_ENGINE_DIR`:
 cmake -S . -B Build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DAE_ENGINE_GIT_REPOSITORY=https://github.com/Arukado01/AwesomeEngine.git -DAE_ENGINE_GIT_TAG=<tag o commit>
 ```
 
-Esta versión de las demos se verificó con el motor en el commit `82685fc471e002f345923b111a3c9c3ddc399f7e`. Nunca se usa una rama que se mueve, como `main`: el build lo rechaza.
+Esta versión de las demos se verificó con el motor en el commit `a7b4f792cf2b61e9e89fdb0f97e2b806ae8a76cc`. Nunca se usa una rama que se mueve, como `main`: el build lo rechaza.
 
 El ejecutable corre desde `Build/`: allí el build copia la base de `Content/` del motor y encima el `Content/` de este proyecto. `Save.json` (récords) y las capturas también viven en `Build/Content/`.
 
@@ -29,7 +29,7 @@ El ejecutable corre desde `Build/`: allí el build copia la base de `Content/` d
 | `Games/Projects/*.json` | Un descriptor por demo: menú (título, controles, orden, visibilidad) y capacidades |
 | `Games/Include`, `Games/Source` | Las cuatro entradas de cada demo (Config, Types, cabecera y fuente) |
 | `Content/` | Texturas, sonidos y músicas de las demos, y el `Config.json` de la ventana |
-| `Tests/` | Pruebas del proyecto: `ctest --test-dir Build` |
+| `Tests/` | Pruebas del proyecto: `ctest --test-dir Build`. `demos.registry` comprueba el registro y el menú, sin ventana. `demos.cycles`, solo en Windows, pasa veinte veces del menú a un juego y vuelve, por las nueve demos, con el motor de verdad, una ventana oculta y en silencio: nada puede crecer y los récords acaban como estaban. Trabaja en una copia de `Content/` en una carpeta temporal |
 
 El menú muestra ocho demos en el orden de `menu.order`. Bounce está registrada sin botón (`menu.visible: false`): se abre por nombre.
 
