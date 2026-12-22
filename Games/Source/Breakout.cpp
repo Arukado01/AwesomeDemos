@@ -147,13 +147,10 @@ void Game::Update() {
    multiplica por deltaTime para que la velocidad (px/s) no dependa de los FPS.
    El chequeo de bordes impide que salga de la ventana. */
 void Game::UpdatePlayer() {
-  float axis = 0.f;
-  if (sf::Joystick::isConnected(0) && sf::Joystick::hasAxis(0, sf::Joystick::Axis::X)) {
-    // SFML entrega el eje entre -100 y 100; se convierte a un valor entre -1 y 1.
-    axis = sf::Joystick::getAxisPosition(0, sf::Joystick::Axis::X) / 100.f;
-  }
+  // Eje X del mando activo por la entrada del motor.
+  float axis = ctx.input.GamepadAxis(ctx.input.ActiveGamepad().value_or(0), sf::Joystick::Axis::X);
 
-  if (std::abs(axis) <= gConfig.joystickDeadzone) {
+  if (axis == 0.f) {
     axis = (ctx.input.Pressed(MoveRight) ? 1.f : 0.f) -
            (ctx.input.Pressed(MoveLeft) ? 1.f : 0.f);
   }

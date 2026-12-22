@@ -156,14 +156,10 @@ namespace Pong {
 
   /* Usa el mando asignado cuando se mueve su eje vertical y el teclado cuando está quieto. */
   void Game::UpdatePlayer(Player &player, Action up, Action down) {
-    float axis = 0.f;
-    if (sf::Joystick::isConnected(player.joystickId) &&
-        sf::Joystick::hasAxis(player.joystickId, sf::Joystick::Axis::Y)) {
-      // SFML entrega el eje entre -100 y 100; lo convertimos a un valor entre -1 y 1.
-      axis = sf::Joystick::getAxisPosition(player.joystickId, sf::Joystick::Axis::Y) / 100.f;
-    }
+    // Eje Y de su mando por la entrada del motor.
+    float axis = ctx.input.GamepadAxis(player.joystickId, sf::Joystick::Axis::Y);
 
-    if (std::abs(axis) <= gConfig.joystickDeadzone) {
+    if (axis == 0.f) {
       axis = (ctx.input.Pressed(down) ? 1.f : 0.f) -
              (ctx.input.Pressed(up) ? 1.f : 0.f);
     }
