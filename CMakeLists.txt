@@ -31,6 +31,9 @@ ae_add_project(demos)
 include(CTest)
 if(BUILD_TESTING)
   ae_add_project_test(demos.registry PROJECT demos SOURCES Tests/RegistryTests.cpp LABELS "demos;headless")
+  # Comprueba que las demos leen la entrada solo por el motor.
+  ae_add_project_test(demos.input PROJECT demos SOURCES Tests/InputTests.cpp LABELS "demos;headless")
+  target_compile_definitions(demos_input PRIVATE DEMOS_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}")
   # Ciclos del menú a cada juego sin crecer ni tocar récords.
   if(WIN32)
     ae_add_project_test(demos.cycles PROJECT demos SOURCES Tests/CyclesTests.cpp LABELS "demos")

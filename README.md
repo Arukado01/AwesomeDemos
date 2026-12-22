@@ -29,7 +29,7 @@ El ejecutable corre desde `Build/`: allí el build copia la base de `Content/` d
 | `Games/Projects/*.json` | Un descriptor por demo: menú (título, controles, orden, visibilidad) y capacidades |
 | `Games/Include`, `Games/Source` | Las cuatro entradas de cada demo (Config, Types, cabecera y fuente) |
 | `Content/` | Texturas, sonidos y músicas de las demos, y el `Config.json` de la ventana |
-| `Tests/` | Pruebas del proyecto: `ctest --test-dir Build`. `demos.registry` comprueba el registro y el menú, sin ventana. `demos.cycles`, solo en Windows, pasa veinte veces del menú a un juego y vuelve, por las nueve demos, con el motor de verdad, una ventana oculta y en silencio: nada puede crecer y los récords acaban como estaban. Trabaja en una copia de `Content/` en una carpeta temporal |
+| `Tests/` | Pruebas del proyecto: `ctest --test-dir Build`. `demos.registry` comprueba el registro y el menú, sin ventana. `demos.input`, también sin ventana, comprueba que ninguna fuente lee el teclado, el ratón o el mando de SFML sin pasar por el motor. `demos.cycles`, solo en Windows, pasa veinte veces del menú a un juego y vuelve, por las nueve demos, con el motor de verdad, una ventana oculta y en silencio: nada puede crecer y los récords acaban como estaban. Trabaja en una copia de `Content/` en una carpeta temporal. `Tests/Performance/` tiene la sonda de rendimiento del menú y Runner, que se compila con `-DAE_PERFORMANCE_PROBES=ON`: un programa que mide y escribe su traza, no una suite de CTest |
 
 El menú muestra ocho demos en el orden de `menu.order`. Bounce está registrada sin botón (`menu.visible: false`): se abre por nombre.
 
