@@ -38,3 +38,8 @@ if(BUILD_TESTING)
     set_tests_properties(demos.cycles PROPERTIES RUN_SERIAL TRUE TIMEOUT 300)
   endif()
 endif()
+
+# Sonda de rendimiento del menú y el Runner, fuera de CTest.
+if(AE_PERFORMANCE_PROBES AND WIN32)
+  ae_add_project_probe(demos_menu_runner_probe PROJECT demos SOURCES Tests/Performance/MenuRunnerProbe.cpp)
+endif()
